@@ -1,0 +1,26 @@
+dataset_name: "PEMS07"
+num_of_vertices: 883
+graph_signal_matrix_filename: "./data/PEMS07/PEMS07.npz"
+level: 1
+num_of_hours: 1
+seq_len: 12
+hidden_size: 64
+output_size: 12
+learning_rate: 0.001
+batch_size: 32
+dim_in: 1
+dim_out: 64
+num_layers: 2
+epochs: 80
+num_heads: 16
+k: 6
+embed_dim: 10
+Model: "MEGCRN"
+historical_sequence: 12
+decomposition_sequence: 56
+future_sequence: 12
+
+train_file: "./data/PEMS07/train_56_trend_event3.npz"
+val_file: "./data/PEMS07/val_56_trend_event3.npz"
+test_file: "./data/PEMS07/test_56_trend_event3.npz"
+time_poling_path: "./data/PEMS07/time_poling_init3.npz"

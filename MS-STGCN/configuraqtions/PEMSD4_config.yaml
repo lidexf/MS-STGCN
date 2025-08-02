@@ -1,0 +1,27 @@
+dataset_name: "PEMS04"
+num_of_vertices: 307
+graph_signal_matrix_filename: "./data/PEMS04/PEMS04.npz"
+level: 1
+num_of_hours: 1
+seq_len: 12
+hidden_size: 64
+output_size: 12
+learning_rate: 0.001
+batch_size: 32
+dim_in: 1
+dim_out: 64
+num_layers: 2
+epochs: 80
+num_heads: 16
+k: 6
+embed_dim: 10
+Model: "AdaHyper"
+historical_sequence: 12
+decomposition_sequence: 56
+future_sequence: 12
+
+train_file: "./data/PEMS04/train_56_trend_event3.npz"
+val_file: "./data/PEMS04/val_56_trend_event3.npz"
+test_file: "./data/PEMS04/test_56_trend_event3.npz"
+time_poling_path: "./data/PEMS04/time_poling_init3.npz"
+#train_56_trend_event3 是局部高频，train_56_trend_event2是全局高频。
